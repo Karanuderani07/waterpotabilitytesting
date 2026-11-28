@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+build/
+dist/
+.ipynb_checkpoints/
+.DS_Store
+
+# data and trained artifacts are reproducible -> not versioned
+data/raw/*
+!data/raw/.gitkeep
+!data/raw/water_potability.csv
+# the trained model is committed so the Streamlit app runs without retraining
